@@ -1,0 +1,82 @@
+# =============================================================================
+# General
+# =============================================================================
+.DS_Store
+*.pem
+
+# Local env files
+.env*.local
+
+# =============================================================================
+# Backend (Java / Maven / Spring) — merged from BackEndJava/.gitignore
+# =============================================================================
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+# =============================================================================
+# Frontend (Node / Expo / React Native) — merged from frontend_tio_da_perua/.gitignore
+# =============================================================================
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# typescript
+*.tsbuildinfo
+
+# generated native folders (Expo prebuild output under the app directory)
+frontend_tio_da_perua/ios/
+frontend_tio_da_perua/android/
+
+# mockup (web prototype - não faz parte do build)
+mockup/
